@@ -81,13 +81,13 @@ In DevOps CI/CD, different stages are commonly used
 * It's more common to organized the DevOps procedure separately in its on pipeline
 
 Code-Commit -----> Code checkout -------> Package ----------> Container Image
-                          DevOps CI                                 CD
-***
 
+                     DevOps CI                                 CD
 
 Clone-git-repo -----> Change Kubernetes manifest ---------> Commit changes -------->GitOps operators (K8S) 
-                                   GitOps CI                                       GitOps CD
-***
+                                  
+                                  GitOps CI                                       GitOps CD
+
 
 
 

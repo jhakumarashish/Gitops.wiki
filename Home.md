@@ -35,14 +35,15 @@
 * A software pipeline define how the output of one command can be used as input of the next command
 * A CI/CD pipeline moves the software build process through its different process 
 
-**CI/CD Pipelines **
+**CI/CD Pipelines**
 * In Devops, CI/CD is organized in pipeline 
 * The pipeline automates all steps in CI/CD according to the need of a specific environment 
 * In DevOps CI/CD, at end of the pipeline, update software is provided 
 * In Kubernets environment, the update software is delivered using image
 * To make it easy to identify new version, image tags should always be used
 
-**Common DevOps CI/CD stages: **
+**Common DevOps CI/CD stages:**
+
 In DevOps CI/CD, different stages are commonly used 
 * Pipeline trigger: the pipeline is triggered automatically when new code is committed. Webhooks are commonly used.
 * Code Checkout: where the code is fetched from the source repository 

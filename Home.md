@@ -1,4 +1,4 @@
-**Common DevOps Stages:**
+# **Common DevOps Stages:**
 
 * Code submission 
 * Code review 
@@ -52,7 +52,36 @@ In DevOps CI/CD, different stages are commonly used
 * Code packaging : Build the container image
 * Automated testing : Ensures the application work as expected
 * Delivery : Produce artifacts that are ready to be deployed in production
-  
+* Deployment: Result in running, update application without having in human intervention.
+
+**GitOps pipelines:**
+* DevOps pipelines can also be used for GitOps
+* A main addition to GitOps pipeline is working of the GitOps operator 
+* In kubernets-intregrated GitOps, the GitOps operator is a Kubernetes resource that that polls the Git repository for changes, and automatically applies updates of changes have been detected 
+**Implementing GitOps CLI : **
+* Common phase in GitOps CI include 
+ * Build (May occur in DevOps pipeline)
+ * Test May occur in DevOps pipeline)
+ * Update application container image (May occur in Devops pipeline)
+ * Clone git configuration repository 
+ * Change Kubernetes manifest file 
+ * Commit changed manifest file back to the git container 
+**Implementing GitOps CD **
+* The mission of GitOps CD is to apply changed manifest to the Kubernetes infrastructure
+* To do so, a GitOps operator may be used to discover changes and apply changed manifests to the Kubernetes cluster
+* Alternative, generic CI/CD pipeline utilities may be use to discover changes manifest to the kubernets cluster  
+
+**DevOps & GitOps overlap:**
+* The goal is DevOps is deliver software 
+* The gol is GitOps is to deliver running applications
+* These could be organized in one single pipeline 
+* It's more common to organized the DevOps procedure separately in its on pipeline
+Code-Commit -----> Code checkout -------> Package ----------> Container Image
+--------------------------------------------------           -----------------
+                          DevOps CI                                 CD
+Clone-git-repo -----> Change Kubernetes manifest ---------> Commit changes -------->GitOps operators (K8S) 
+---------------------------------------------------------------------------       ------------------------
+                                   GitOps CI                                       GitOps CD
 
 
  

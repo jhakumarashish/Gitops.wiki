@@ -66,7 +66,8 @@ In DevOps CI/CD, different stages are commonly used
  * Clone git configuration repository 
  * Change Kubernetes manifest file 
  * Commit changed manifest file back to the git container 
-# **Implementing GitOps CD **
+
+# Implementing GitOps CD
 * The mission of GitOps CD is to apply changed manifest to the Kubernetes infrastructure
 * To do so, a GitOps operator may be used to discover changes and apply changed manifests to the Kubernetes cluster
 * Alternative, generic CI/CD pipeline utilities may be use to discover changes manifest to the kubernets cluster  
